@@ -10,7 +10,7 @@
     <div class="work-grid">
       @for (w of work(); track $index) {
         <article class="card" appReveal [appBgImage]="w.image">
-          <div><small>{{ w.type }} · {{ w.year }}</small><h3>{{ w.title }}</h3><p>Role: {{ w.role }}</p></div>
+          <div><small>{{ w.type }}@if (w.year) { · {{ w.year }} }</small><h3>{{ w.title }}</h3>@if (w.role) { <p>Role: {{ w.role }}</p> }</div>
         </article>
       }
     </div>

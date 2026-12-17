@@ -21,6 +21,13 @@ describe('ShowreelSection', () => {
     expect(el.querySelectorAll('.vthumb').length).toBe(2);
     expect(el.querySelector('video')).toBeTruthy();
   });
+  it('shows each dance video as a local player', () => {
+    fixture.componentRef.setInput('reels', PORTFOLIO_FIXTURE.reels);
+    fixture.detectChanges();
+    const video: HTMLVideoElement = fixture.nativeElement.querySelector('.reels video');
+    expect(video.getAttribute('src')).toBe('assets/videos/none.mp4');
+    expect(fixture.nativeElement.querySelector('.reels iframe')).toBeNull();
+  });
   it('switches to the youtube video when selected', () => {
     fixture.componentInstance.select(1);
     fixture.detectChanges();

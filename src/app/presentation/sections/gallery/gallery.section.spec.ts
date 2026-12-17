@@ -21,6 +21,16 @@ describe('GallerySection', () => {
     expect(el.querySelectorAll('.g').length).toBe(3);
     expect(el.querySelector('.lightbox')).toBeNull();
   });
+  it('filters by category and keeps the lightbox inside it', () => {
+    const c = fixture.componentInstance;
+    c.show('Model');
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelectorAll('.g').length).toBe(2);
+    c.open(1);
+    expect(c.current()).toBe('c.jpg');
+    c.step(1);
+    expect(c.current()).toBe('a.jpg');
+  });
   it('opens, steps and closes the lightbox', () => {
     const c = fixture.componentInstance;
     c.open(0);

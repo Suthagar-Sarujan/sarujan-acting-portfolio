@@ -1,10 +1,15 @@
 <section class="section dark" id="gallery">
   <div class="wrap">
     <h2 class="title center" appReveal>Photo <em>Gallery</em></h2>
+    <div class="filters" appReveal>
+      @for (c of categories(); track c) {
+        <button type="button" [class.active]="c === filter()" [attr.aria-pressed]="c === filter()" (click)="show(c)">{{ c }}</button>
+      }
+    </div>
     <div class="masonry">
-      @for (src of images(); track $index) {
+      @for (photo of visible(); track photo.src) {
         <div class="g" appReveal (click)="open($index)">
-          <img loading="lazy" [src]="src" [alt]="'Photo ' + ($index + 1)" (error)="hide($event)">
+          <img loading="lazy" [src]="photo.src" [alt]="photo.category + ' ' + ($index + 1)" (error)="hide($event)">
         </div>
       }
     </div>

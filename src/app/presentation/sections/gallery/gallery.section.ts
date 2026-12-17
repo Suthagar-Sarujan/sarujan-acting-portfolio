@@ -1,4 +1,5 @@
 import { Component, HostListener, computed, input, signal } from '@angular/core';
+import { Photo } from '../../../domain/models/portfolio.model';
 import { RevealDirective } from '../../shared/reveal.directive';
 
 @Component({
@@ -8,17 +9,22 @@ import { RevealDirective } from '../../shared/reveal.directive';
   styleUrl: './gallery.section.scss',
 })
 export class GallerySection {
-  readonly images = input.required<string[]>();
+  readonly images = input.required<Photo[]>();
+  readonly filter = signal('All');
+  readonly categories = computed(() => ['All', ...new Set(this.images().map(p => p.category))]);
+  readonly visible = computed(() =>
+    this.images().filter(p => this.filter() === 'All' || p.category === this.filter()));
   private readonly active = signal<number | null>(null);
   readonly current = computed(() => {
     const i = this.active();
-    return i === null ? null : this.images()[i];
+    return i === null ? null : this.visible()[i].src;
   });
 
+  show(category: string): void { this.close(); this.filter.set(category); }
   open(i: number): void { this.active.set(i); }
   close(): void { this.active.set(null); }
   step(d: number): void {
-    const n = this.images().length;
+    const n = this.visible().length;
     this.active.update(i => (i === null ? null : (i + d + n) % n));
   }
   hide(e: Event): void { (e.target as HTMLElement).style.display = 'none'; }

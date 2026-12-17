@@ -1,3 +1,12 @@
+.filters {
+  display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 30px;
+  button {
+    background: none; color: var(--fg); border: 1px solid var(--line); border-radius: 99px; padding: 8px 22px; cursor: pointer; transition: .25s;
+    &:hover { border-color: var(--gold); }
+    &.active { background: var(--gold); border-color: var(--gold); color: #14110a; }
+  }
+}
+
 .masonry {
   columns: 3 260px; column-gap: 16px;
   .g {

@@ -34,19 +34,19 @@
   },
   "videos": [
     {
-      "title": "Acting Showreel 2026",
-      "file": "assets/videos/showreel.mp4",
-      "poster": "assets/images/showreel-poster.jpg"
+      "title": "Animal Instinct · Madharasi",
+      "file": "assets/videos/animal-instinct.mp4",
+      "poster": "assets/images/animal-instinct.jpg"
     },
     {
-      "title": "Monologue - Drama",
-      "file": "assets/videos/monologue.mp4",
-      "poster": "assets/images/monologue.jpg"
+      "title": "ARASAN Promo Recreation",
+      "file": "assets/videos/arasan-recreation.mp4",
+      "poster": "assets/images/arasan-recreation.jpg"
     },
     {
-      "title": "Short Film Clip",
-      "youtube": "",
-      "poster": "assets/images/clip.jpg"
+      "title": "Vanalavum Pugazhonga",
+      "file": "assets/videos/vanalavum-pugazhonga.mp4",
+      "poster": "assets/images/vanalavum-pugazhonga.jpg"
     }
   ],
   "now": [
@@ -68,44 +68,119 @@
   ],
   "work": [
     {
-      "title": "Project Title",
-      "type": "Short Film",
-      "role": "Lead",
-      "year": "2026",
-      "image": "assets/images/work1.jpg"
+      "title": "Animal Instinct · Madharasi",
+      "type": "Acting Video",
+      "role": "Starring",
+      "image": "assets/images/animal-instinct.jpg"
     },
     {
-      "title": "Project Title",
-      "type": "Stage Play",
-      "role": "Supporting",
-      "year": "2025",
-      "image": "assets/images/work2.jpg"
+      "title": "ARASAN Promo Recreation",
+      "type": "Recreation Video",
+      "image": "assets/images/arasan-recreation.jpg"
     },
     {
-      "title": "Project Title",
-      "type": "Music Video",
-      "role": "Lead",
-      "year": "2025",
-      "image": "assets/images/work3.jpg"
-    },
-    {
-      "title": "Project Title",
-      "type": "TV / Web Series",
-      "role": "Guest",
-      "year": "2024",
-      "image": "assets/images/work4.jpg"
+      "title": "Vanalavum Pugazhonga",
+      "type": "Documentary",
+      "image": "assets/images/vanalavum-pugazhonga.jpg"
     }
   ],
   "gallery": [
-    "assets/images/gallery1.jpg",
-    "assets/images/gallery2.jpg",
-    "assets/images/gallery3.jpg",
-    "assets/images/gallery4.jpg",
-    "assets/images/gallery5.jpg",
-    "assets/images/gallery6.jpg",
-    "assets/images/gallery7.jpg",
-    "assets/images/gallery8.jpg",
-    "assets/images/gallery9.jpg"
+    {
+      "src": "assets/images/gallery/model-01.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-02.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-03.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-04.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-05.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-06.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-07.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-08.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-09.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-10.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-11.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-12.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-13.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-14.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/model-15.jpg",
+      "category": "Model Photos"
+    },
+    {
+      "src": "assets/images/gallery/shoot-01.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-02.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-03.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-04.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-05.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-06.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-07.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-08.jpg",
+      "category": "Shoot Stills"
+    },
+    {
+      "src": "assets/images/gallery/shoot-09.jpg",
+      "category": "Shoot Stills"
+    }
   ],
   "journey": [
     {
@@ -133,9 +208,61 @@
     "text": "Available for film, TV, stage, commercials and collaborations. Let's talk.",
     "email": "suthagarsarujan93@gmail.com",
     "phone": "",
-    "instagram": "https://instagram.com/",
+    "instagram": "https://www.instagram.com/suthagarsarujan.3",
     "youtube": "",
-    "facebook": "https://facebook.com/",
-    "tiktok": "https://tiktok.com/"
-  }
+    "facebook": "",
+    "tiktok": "https://www.tiktok.com/@suthagar.sarujan"
+  },
+  "reels": [
+    {
+      "title": "Annakiliye",
+      "file": "assets/videos/reel-annakiliye.mp4",
+      "poster": "assets/images/reel-annakiliye.jpg"
+    },
+    {
+      "title": "Dance Doesn't Need a Stage",
+      "file": "assets/videos/reel-dance-doesn-t-need-a-stage.mp4",
+      "poster": "assets/images/reel-dance-doesn-t-need-a-stage.jpg"
+    },
+    {
+      "title": "Radhimaa",
+      "file": "assets/videos/reel-radhimaa.mp4",
+      "poster": "assets/images/reel-radhimaa.jpg"
+    },
+    {
+      "title": "Thalapathy · One Last Dance",
+      "file": "assets/videos/reel-thalapathy-one-last-dance.mp4",
+      "poster": "assets/images/reel-thalapathy-one-last-dance.jpg"
+    },
+    {
+      "title": "Majaa",
+      "file": "assets/videos/reel-majaa.mp4",
+      "poster": "assets/images/reel-majaa.jpg"
+    },
+    {
+      "title": "Kanmoodi Thirakumpodhu · Sachein",
+      "file": "assets/videos/reel-kanmoodi-thirakumpodhu.mp4",
+      "poster": "assets/images/reel-kanmoodi-thirakumpodhu.jpg"
+    },
+    {
+      "title": "Pavazha Malli",
+      "file": "assets/videos/reel-pavazha-malli.mp4",
+      "poster": "assets/images/reel-pavazha-malli.jpg"
+    },
+    {
+      "title": "King of Mass",
+      "file": "assets/videos/reel-king-of-mass.mp4",
+      "poster": "assets/images/reel-king-of-mass.jpg"
+    },
+    {
+      "title": "Kacheri",
+      "file": "assets/videos/reel-kacheri.mp4",
+      "poster": "assets/images/reel-kacheri.jpg"
+    },
+    {
+      "title": "Salambala",
+      "file": "assets/videos/reel-salambala.mp4",
+      "poster": "assets/images/reel-salambala.jpg"
+    }
+  ]
 }

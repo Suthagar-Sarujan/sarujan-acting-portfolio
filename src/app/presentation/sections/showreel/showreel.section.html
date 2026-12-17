@@ -1,12 +1,12 @@
 <section class="section dark" id="showreel">
   <div class="wrap">
     <h2 class="title center" appReveal>Showreel <em>&amp; Videos</em></h2>
-    <div class="video-main" appReveal>
+    <div class="video-main" [class.vertical]="vertical()" appReveal>
       @if (current(); as v) {
         @if (youtubeUrl(); as url) {
           <iframe [src]="url" allowfullscreen allow="encrypted-media;picture-in-picture"></iframe>
         } @else if (v.file && !failed()) {
-          <video controls preload="metadata" [attr.poster]="v.poster" [src]="v.file" (error)="failed.set(true)"></video>
+          <video controls playsinline preload="metadata" [attr.poster]="v.poster" [src]="v.file" (error)="failed.set(true)"></video>
         } @else {
           <div class="vempty">
             @if (v.file) { Add <b>{{ v.file }}</b><br>to show this video. } @else { Video coming soon. }
@@ -21,5 +21,16 @@
         </div>
       }
     </div>
+    @if (reels().length) {
+      <h2 class="title center sub" appReveal>Dance &amp; Music <em>Videos</em></h2>
+      <div class="reels">
+        @for (r of reels(); track r.file) {
+          <figure>
+            <video controls playsinline preload="none" [attr.poster]="r.poster" [src]="r.file" (play)="pauseOthers($event)"></video>
+            <figcaption>{{ r.title }}</figcaption>
+          </figure>
+        }
+      </div>
+    }
   </div>
 </section>
