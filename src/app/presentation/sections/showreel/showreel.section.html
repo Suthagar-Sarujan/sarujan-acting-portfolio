@@ -1,6 +1,7 @@
 <section class="section dark" id="showreel">
   <div class="wrap">
-    <h2 class="title center" appReveal>Showreel <em>&amp; Videos</em></h2>
+    <h2 class="title" appReveal>Showreel</h2>
+    <div class="stage">
     <div class="video-main" [class.vertical]="vertical()" appReveal>
       @if (current(); as v) {
         @if (youtubeUrl(); as url) {
@@ -16,16 +17,23 @@
     </div>
     <div class="video-list">
       @for (v of videos(); track $index) {
-        <div class="vthumb" [class.active]="$index === index()" [appBgImage]="v.poster" (click)="select($index)">
-          <span>{{ v.title }}</span>
-        </div>
+        <button type="button" class="vthumb" [class.active]="$index === index()" [attr.aria-pressed]="$index === index()" (click)="select($index)">
+          <i [appBgImage]="v.poster"></i><span>{{ v.title }}</span>
+        </button>
       }
     </div>
+    </div>
     @if (reels().length) {
-      <h2 class="title center sub" appReveal>Dance &amp; Music <em>Videos</em></h2>
-      <div class="reels">
+      <div class="rail-head">
+        <h2 class="title sub" appReveal>Dance &amp; music</h2>
+        <div class="arrows">
+          <button type="button" (click)="rail.scrollBy({ left: -rail.clientWidth * 0.8, behavior: 'smooth' })" aria-label="Previous videos">‹</button>
+          <button type="button" (click)="rail.scrollBy({ left: rail.clientWidth * 0.8, behavior: 'smooth' })" aria-label="More videos">›</button>
+        </div>
+      </div>
+      <div class="reels" #rail>
         @for (r of reels(); track r.file) {
-          <figure>
+          <figure appReveal [style.--i]="$index % 5">
             <video controls playsinline preload="none" [attr.poster]="r.poster" [src]="r.file" (play)="pauseOthers($event)"></video>
             <figcaption>{{ r.title }}</figcaption>
           </figure>

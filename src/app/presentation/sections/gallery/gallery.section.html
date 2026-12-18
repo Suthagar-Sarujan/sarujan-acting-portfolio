@@ -1,6 +1,6 @@
 <section class="section dark" id="gallery">
   <div class="wrap">
-    <h2 class="title center" appReveal>Photo <em>Gallery</em></h2>
+    <h2 class="title" appReveal>Gallery</h2>
     <div class="filters" appReveal>
       @for (c of categories(); track c) {
         <button type="button" [class.active]="c === filter()" [attr.aria-pressed]="c === filter()" (click)="show(c)">{{ c }}</button>
@@ -8,7 +8,7 @@
     </div>
     <div class="masonry">
       @for (photo of visible(); track photo.src) {
-        <div class="g" appReveal (click)="open($index)">
+        <div class="g" appReveal [style.--i]="$index % 4" tabindex="0" role="button" (click)="open($index)" (keydown.enter)="open($index)">
           <img loading="lazy" [src]="photo.src" [alt]="photo.category + ' ' + ($index + 1)" (error)="hide($event)">
         </div>
       }

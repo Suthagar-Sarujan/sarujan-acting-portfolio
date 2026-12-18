@@ -1,28 +1,14 @@
-.about-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 70px; align-items: center; }
-.portrait {
-  aspect-ratio: 4/5; border-radius: var(--r); background: linear-gradient(145deg, #2a2218, #15120d) center/cover;
-  position: relative; box-shadow: 0 30px 60px rgba(0, 0, 0, .5);
-  &::after { content: ""; position: absolute; inset: -14px 14px 14px -14px; border: 1px solid var(--gold); border-radius: var(--r); z-index: -1; }
-}
+.about-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.portrait { aspect-ratio: 4/5; border-radius: var(--r); background: #16393f center/cover; position: sticky; top: 96px; }
 .stats {
-  display: flex; gap: 40px; margin: 28px 0;
-  b { display: block; font: 700 40px var(--font); color: var(--gold); }
-  span { font-size: 13px; color: var(--mute); text-transform: uppercase; letter-spacing: .1em; }
+  display: flex; gap: 56px; margin: 36px 0; padding: 24px 0; border-block: 1px solid var(--line);
+  b { display: block; font-size: 64px; font-weight: 800; font-stretch: 75%; line-height: 1; color: var(--accent); }
+  span { color: var(--mute); }
 }
-.chips { display: flex; flex-wrap: wrap; gap: 10px; li { border: 1px solid var(--line); padding: 6px 16px; border-radius: 99px; font-size: 14px; color: #d6d2ca; } }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; li { background: #16393f; padding: 5px 14px; border-radius: var(--r); font-size: 15px; } }
+.name { background: none; color: var(--accent); font-weight: 700; }
 
 @media (max-width: 860px) {
-  .about-grid { grid-template-columns: 1fr; gap: 50px; }
-  .portrait { max-width: 380px; margin: auto; }
-  .stats { gap: 26px; }
-}
-
-// Highlighted name in the bio: coloured letters (no background), shifts colour and glows on hover
-.name {
-  font-weight: 700; cursor: default;
-  background: linear-gradient(90deg, #f0cf8c, #d4a85a 50%, #f0cf8c);
-  background-size: 200% 100%; background-position: 0 0;
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-  transition: background-position .6s, filter .3s;
-  &:hover { background-position: 100% 0; filter: drop-shadow(0 0 8px rgba(240, 207, 140, .7)); }
+  .about-grid { grid-template-columns: 1fr; }
+  .portrait { position: static; width: 100%; max-width: 420px; }
 }

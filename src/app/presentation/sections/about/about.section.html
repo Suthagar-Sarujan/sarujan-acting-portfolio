@@ -14,7 +14,7 @@
         }
       </ul>
       <ul class="chips">
-        @for (s of about().skills; track s) { <li>{{ s }}</li> }
+        @for (s of about().skills; track s) { <li appReveal [style.--i]="$index">{{ s }}</li> }
       </ul>
     </div>
   </div>

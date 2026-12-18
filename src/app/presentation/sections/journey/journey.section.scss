@@ -1,8 +1,7 @@
-.timeline { position: relative; padding-left: 36px; border-left: 1px solid var(--gold); }
 .tl {
-  position: relative; margin-bottom: 44px;
-  &::before { content: ""; position: absolute; left: -43px; top: 8px; width: 13px; height: 13px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 6px rgba(212, 168, 90, .18); }
-  b { color: var(--gold); letter-spacing: .15em; font-size: 14px; }
-  h3 { font: 600 24px var(--font); }
+  display: grid; grid-template-columns: 180px 1fr; column-gap: 24px; padding: 30px 0; border-top: 1px solid var(--line);
+  b { grid-row: span 2; font-size: 64px; font-weight: 800; font-stretch: 75%; line-height: 1; color: var(--accent); }
+  h3 { font-size: 26px; font-weight: 700; line-height: 1.2; }
   p { color: var(--mute); }
 }
+@media (max-width: 640px) { .tl { grid-template-columns: 1fr; b { grid-row: auto; margin-bottom: 8px; } } }

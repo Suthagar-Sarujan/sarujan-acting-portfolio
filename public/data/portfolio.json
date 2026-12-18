@@ -1,6 +1,6 @@
 {
   "name": "Sarujan",
-  "role": "Actor · Performer · Dancer · Singer · Content Creator",
+  "role": "",
   "tagline": "Bringing honest characters to life on screen and stage.",
   "heroImage": "assets/images/hero.jpg",
   "heroVideo": "assets/videos/banner.mp4",
@@ -53,7 +53,7 @@
     {
       "icon": "video",
       "title": "Currently filming",
-      "text": "Working on a new short film (add details here)."
+      "text": "Working on a new short film."
     },
     {
       "icon": "mic",
@@ -185,8 +185,8 @@
   "journey": [
     {
       "year": "2026",
-      "title": "First Film Opportunity",
-      "text": "After participating in auditions, I was selected for a film role, marking an exciting new chapter in my acting journey and opening the door to new opportunities in cinema."
+      "title": "Recent Acting & Creative Experiences",
+      "text": "Actively involved in short films, acting auditions, promotional activities, and dance videos, gaining experience and exploring new opportunities in the entertainment industry."
     },
     {
       "year": "2025",

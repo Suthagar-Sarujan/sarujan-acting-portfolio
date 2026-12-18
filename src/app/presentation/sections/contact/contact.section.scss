@@ -1,2 +1,10 @@
-.contact { background: radial-gradient(circle at 50% 0, #2b2012, var(--bg) 70%); }
-.contact-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+.contact { background: var(--accent); color: var(--accent-ink); }
+.title { font-size: clamp(64px, 12vw, 180px); max-width: 9ch; }
+.prose { color: inherit; font-size: 21px; }
+.contact-links {
+  display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px;
+  .btn { border-color: var(--accent-ink); color: var(--accent-ink); overflow-wrap: anywhere; }
+  .btn.primary { background: var(--accent-ink); color: var(--accent); }
+  .btn:hover { background: var(--fg); color: var(--accent-ink); }
+  .btn:focus-visible { outline-color: var(--accent-ink); }
+}

@@ -1,6 +1,12 @@
 @if (portfolio(); as p) {
   <app-navbar [name]="p.name" />
   <app-hero [data]="p" />
+  <div class="ticker" aria-hidden="true">
+    <ul>
+      @for (s of p.about.skills; track s) { <li>{{ s }}</li> }
+      @for (s of p.about.skills; track s) { <li>{{ s }}</li> }
+    </ul>
+  </div>
   <app-about [about]="p.about" [name]="p.name" />
   <app-showreel [videos]="p.videos" [reels]="p.reels" />
   <app-work [now]="p.now" [work]="p.work" />
